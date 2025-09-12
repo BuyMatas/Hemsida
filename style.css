@@ -1,0 +1,15 @@
+body{
+    width: 60vw;
+    margin: 0 auto;
+    
+}
+h1{
+    text-align: center;
+}
+div{
+float: left;
+width: 50%;
+display: block;
+}
+
+
